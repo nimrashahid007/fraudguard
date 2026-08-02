@@ -4,13 +4,13 @@
 
 **Live app:** _https://fraudguard-nine.vercel.app/_
 
-----
+-----
 
 ## Why this exists
 
 Insurance fraud costs insurers and honest policyholders through higher premiums — billions of dollars a year. Most of it hides in claims that look routine at a glance. FraudGuard scores every incoming claim the moment it's submitted, explains *why* it scored the way it did, and gives investigators a prioritized queue instead of a flat list, so the claims most worth a closer look surface first.
 
-This is a portfolio/demo project built to show how a full ML pipeline — from feature engineering through a trained classifier to a usable investigator-facing UI — fits together end to end.
+This is a portfolio/demo project built to show how a full ML pipeline — from feature engineering through a trained classifier to a usable investigator-facing UI — fits together end-to-end.
 
 ## How it works
 
