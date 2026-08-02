@@ -4,7 +4,7 @@
 
 **Live app:** _https://fraudguard-nine.vercel.app/_
 
----
+----
 
 ## Why this exists
 
