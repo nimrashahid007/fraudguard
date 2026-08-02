@@ -8,7 +8,7 @@
 
 ## Why this exists
 
-Insurance fraud costs insurers — and honest policyholders, through higher premiums — billions of dollars a year. Most of it hides in claims that look routine at a glance. FraudGuard scores every incoming claim the moment it's submitted, explains *why* it scored the way it did, and gives investigators a prioritized queue instead of a flat list, so the claims most worth a closer look surface first.
+Insurance fraud costs insurers and honest policyholders through higher premiums — billions of dollars a year. Most of it hides in claims that look routine at a glance. FraudGuard scores every incoming claim the moment it's submitted, explains *why* it scored the way it did, and gives investigators a prioritized queue instead of a flat list, so the claims most worth a closer look surface first.
 
 This is a portfolio/demo project built to show how a full ML pipeline — from feature engineering through a trained classifier to a usable investigator-facing UI — fits together end to end.
 
@@ -34,7 +34,7 @@ This is a portfolio/demo project built to show how a full ML pipeline — from f
 | Days to report | Long delays between incident and report correlate with staged claims |
 | Prior claims | A pattern of frequent claims raises the prior probability of fraud |
 | Witness present | Uncorroborated claims are harder to verify |
-| Location mismatch | Reported vs. recorded incident location disagreeing is a strong signal |
+| Location mismatch | Reported vs. recorded incident location disagreement is a strong signal |
 | Round-number amounts | Suspiciously round claim amounts are a known fraud heuristic |
 | Claim amount vs. type | Amounts far outside the norm for a claim type warrant a second look |
 | Severity vs. policy tenure | A major loss on a brand-new policy is a classic red flag |
