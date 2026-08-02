@@ -2,7 +2,7 @@
 
 **AI-assisted insurance claim fraud detection.** Submit a claim, get an instant risk score with a plain-language explanation, and work a prioritized investigation queue instead of a flat list.
 
-**Live app:** _https://fraudguard-ds2nee1br-nimras-projects-47834783.vercel.app/_
+**Live app:** _https://fraudguard-nine.vercel.app/_
 
 ---
 
